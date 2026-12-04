@@ -6,6 +6,12 @@ permalink: /projects/
 <div class="page-wrap">
 {% include tabnav.html %}
 <div class="project-grid">
+  <div class="project-card">
+  <h4>Detection as Code: Sigma to Sentinel Pipeline</h4>
+  <p class="project-tags">Sigma · KQL · Microsoft Sentinel · GitHub Actions · Python · MITRE ATT&CK</p>
+  <p>CI/CD pipeline that treats detections like software. Sigma rules are linted, unit-tested against true and false positive events, converted to KQL with pySigma, and deployed to Microsoft Sentinel as scheduled analytics rules through GitHub Actions using passwordless OIDC. Includes six ATT&CK-mapped Windows detections and setup docs.</p>
+  <a href="https://github.com/Amaalim1/detection-as-code">View on GitHub →</a>
+</div>
 <div class="project-card">
   <h4>IAM Lifecycle: Joiner, Mover, Leaver</h4>
   <p class="project-tags">Entra ID · Microsoft Graph · PowerShell · KQL · Microsoft Sentinel</p>
