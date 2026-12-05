@@ -81,7 +81,7 @@ Beyond traditional Security Operations, I'm increasingly interested in AI, Cyber
 <p><strong>Cybersecurity Analyst (Co-op)</strong>, TD Bank<br>
 <em>Jan 2026 to Apr 2026</em></p>
 
-<p><strong>Enterprise Security Support</strong>, Dream Unlimited<br>
+<p><strong>Technical Security Support Analyst </strong>, Dream Unlimited<br>
 <em>Jul 2024 to Mar 2025</em></p>
 
 <p><strong>IT  Support</strong>, Canadian Appliance Source<br>
