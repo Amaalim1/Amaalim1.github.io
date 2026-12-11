@@ -10,7 +10,7 @@ permalink: /projects/
   <h4>AWS Incident Investigation: Abused IAM Key and Public S3 Bucket</h4>
   <p class="project-tags">Splunk · SPL · AWS CloudTrail · S3 · IAM · MITRE ATT&CK</p>
   <p>SOC-style investigation of Splunk's BOTS v3 dataset. Traced an IAM access key tested from four IPs (629 of 646 calls denied) to its disablement 20 minutes later, then a no-MFA console session that granted READ and WRITE on an S3 bucket to everyone. Includes a UTC timeline, screenshot proof, response steps, and three detection searches for public bucket ACLs, multi-IP key abuse, and console logins without MFA.</p>
-  <a href="https://github.com/Amaalim1/aws-iam-key-abuse-public-s3-bucket">View on GitHub →</a>
+  <a href="https://github.com/Amaalim1/Soc-investigations-botsv3">View on GitHub →</a>
 </div>
   <div class="project-card">
   <h4>Detection as Code: Sigma to Sentinel Pipeline</h4>
