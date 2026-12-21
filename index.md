@@ -122,7 +122,6 @@ Honours Bachelor of Information Technology (Cybersecurity)
 <li>Python</li>
 <li>PowerShell</li>
 <li>KQL</li>
-<li>SQL</li>
 <li>Bash</li>
 </ul>
 </div>
