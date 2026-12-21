@@ -6,7 +6,7 @@ minima:
   skin: classic
   social_links:
     - { platform: github,   user_url: "https://github.com/Amaalim1" }
-    - { platform: linkedin, user_url: "https://www.linkedin.com/in/https://www.linkedin.com/in/abdiaziz-maalim/" }
+    - { platform: linkedin, user_url: "https://www.linkedin.com/in/abdiaziz-maalim/" }
     - { platform: email,    user_url: "mailto:you@example.com" }
 header_pages:
   - projects.md
