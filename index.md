@@ -36,7 +36,7 @@ permalink: /
   <div class="hero-tags"> SOC Operations • Threat Detection • Incident Response • Threat Intelligence • SIEM Engineering • AI</div>
   <div class="hero-buttons">
     <a href="https://github.com/Amaalim1">GitHub</a>
-    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+    <a href="https://www.linkedin.com/in/abdiaziz-maalim/">LinkedIn</a>
     <a href="mailto:you@example.com">Email</a>
   </div>
 </div>
