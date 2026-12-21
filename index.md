@@ -109,15 +109,12 @@ Honours Bachelor of Information Technology (Cybersecurity)
 <li>Microsoft Defender XDR</li>
 <li>Microsoft Defender for Endpoint</li>
 <li>Splunk</li>
-<li>Wazuh</li>
 <li>ServiceNow</li>
 <li>Burp Suite</li>
 <li>Ffuf</li>
 <li>Wfuzz</li>
-<li>Metasploit</li>
 <li>Wireshark</li>
 <li>Nmap</li>
-<li>Qualys</li>
 </ul>
 </div>
 <div class="skill-card">
