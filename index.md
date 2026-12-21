@@ -113,7 +113,6 @@ Honours Bachelor of Information Technology (Cybersecurity)
 <li>Burp Suite</li>
 <li>Ffuf</li>
 <li>Wfuzz</li>
-<li>Wireshark</li>
 <li>Nmap</li>
 </ul>
 </div>
