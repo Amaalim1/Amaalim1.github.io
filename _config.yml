@@ -1,15 +1,22 @@
 title: Abdiaziz Maalim
 description: >-
-  cybersecurity professional focusing on Security Operations, Incident Response, detection engineering, threat intelligence, and blue team operations, with a growing interest in purple teaming.
+  Cybersecurity Analyst focused on Security Operations, Detection Engineering,
+  Incident Response, Threat Intelligence, and Identity Security.
+url: "https://amaalim1.github.io"
+baseurl: ""
+
 theme: minima
+
 minima:
-  skin: classic
+  skin: dark
   social_links:
-    - { platform: github,   user_url: "https://github.com/Amaalim1" }
+    - { platform: github, user_url: "https://github.com/Amaalim1" }
     - { platform: linkedin, user_url: "https://www.linkedin.com/in/abdiaziz-maalim/" }
-    - { platform: email,    user_url: "mailto:you@example.com" }
+
 header_pages:
   - projects.md
+
 plugins:
   - jekyll-feed
 
+markdown: kramdown
