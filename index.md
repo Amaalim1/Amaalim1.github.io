@@ -33,7 +33,7 @@ permalink: /
 <div class="hero">
   <h1>Abdiaziz Maalim</h1>
   <div class="hero-title">Cybersecurity Analyst</div>
-  <div class="hero-tags"> SOC Operations • Threat Detection • Incident Response • Threat Intelligence • SIEM Engineering • AI</div>
+  <div class="hero-tags"> Security Operations · Detection Engineering · Incident Response · IAM</div>
   <div class="hero-buttons">
     <a href="https://github.com/Amaalim1">GitHub</a>
     <a href="https://www.linkedin.com/in/abdiaziz-maalim/">LinkedIn</a>
